@@ -1,6 +1,7 @@
 ### **Quick navigation**
 
-[Player](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#player)
+* [Player](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#player)
+* 
 
 General
 
