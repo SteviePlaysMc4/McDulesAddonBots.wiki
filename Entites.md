@@ -1,15 +1,11 @@
 ### **Quick navigation**
 
 * [Player](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#player)
-* 
+* [Skeleton](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#skeleton)
 
-General
-
-Full permissions
-
-Rank based permissions
-
+### **Information**
 Each Entity will have One(1) Specific targeted player to kill. If this is done then the entity finds another target.
+
 ### **Player**
 
 A Player fights like a real player but the only thing is, its not a player. The Player Bot will be given the same kit to all the other players when the game starts. If no kits are selected then the player bot will use the Default kit which is given to them if is enabled. Player bots also have special effects which can be given to them if they are wearing or holding a specific item. Remember Player bots are not players. Player bots will have the ability to the following things.
