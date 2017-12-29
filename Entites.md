@@ -13,9 +13,8 @@ Rank based permissions
 
 ### **Skeleton**
 
-Skeleton only uses an enchant bow with Infinity 1 to PvP against other players. This bow will have the ability to the following things.
+Skeleton only uses an enchant bow with Infinity 1 to PvP against other players. Skeleton's will target a player with a Single arrow. This arrow will have the ability to the following things.
 
-- Shoot a normal Arrow
 - Fire - is used randomly
 - KnockBack - is used when a player is very close to the Skeleton. 
 - Weekness Effect - is used randomly
