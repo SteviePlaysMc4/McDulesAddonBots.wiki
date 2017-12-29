@@ -11,6 +11,8 @@ Each Entity will have One(1) Specific targeted player to kill. If this is done t
 
 A Player fights like a real player but the only thing is, its not a player. The Player Bot will be given the same kit to all the other players when the game starts. If no kits are selected then the player bot will use the Default kit which is given to them if is enabled. Player bots also have special effects which can be given to them if they are wearing or holding a specific item. Remember Player bots are not players. Player bots will have the ability to the following things.
 
+- Wear the Strongest armor in inventory
+- Use the strongest weapon in inventory
 - Swap from Range to Melee and Back
 - Switch weapon when hand is empty
 - AutoEquip Armor
