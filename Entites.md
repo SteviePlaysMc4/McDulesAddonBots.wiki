@@ -19,6 +19,17 @@ A BotPlayer fights like a real player but the only thing is, its not a player. T
 - Shoot SnowBalls and Eggs, Arrows
 - Use GoldenApples, Strength Potions, Speed Potions, Splash Healing Potions and Soup
 
+### **Zombie**
+
+A Zombie is similar to a BotPlayer. The only difference is Zombie's come in a difference form and makes noise. If no kits are selected, Zombies will use the bare hands to find. Zombie's will also have the ability to the following things.
+
+- Wear the Strongest armor in inventory
+- Use the strongest weapon in inventory
+- Switch weapon when hand is empty
+- AutoEquip Armor
+- Use GoldenApples, Strength Potions, Speed Potions, Splash Healing Potions and Soup
+
+
 ### **Skeleton**
 
 Skeleton only uses an enchant bow with infinity 1 which is given to them when the fight beings. Skeleton's will target a specific player with a single arrow. If another player gets to close to the Skeleton, It will shoot them with a knockback arrow. This arrow will also have the ability to the following things.
