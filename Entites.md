@@ -1,6 +1,5 @@
 ### **Quick navigation**
 
-[heyy](hh)
 
 General
 
