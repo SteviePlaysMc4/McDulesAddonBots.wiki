@@ -8,12 +8,12 @@ Full permissions
 
 Rank based permissions
 
-
+Each Entity will have One(1) Specific targeted player to kill. If this is done then the entity finds another player target.
 ### **Player**
 
 ### **Skeleton**
 
-Skeleton only uses an enchant bow with Infinity 1 to PvP against other players. Skeleton's will target a player with a Single arrow. This arrow will have the ability to the following things.
+Skeleton only uses an enchant bow with Infinity 1 to PvP against other players. Skeleton's will target a specific player with a Single arrow. If another player gets to close to the Skeleton, It will shoot them with a KnockBack. This arrow will also have the ability to the following things.
 
 - Fire - is used randomly
 - KnockBack - is used when a player is very close to the Skeleton. 
