@@ -6,7 +6,7 @@
 * [Skeleton](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#skeleton)
 
 ### **Information**
-Each entity will have One(1) Specific targeted player to kill. If this is done, the entity will find another target.
+Each entity will have One(1) specific player to kill. If this is done, the entity will find another target.
 
 ### **BotPlayer**
 
