@@ -22,7 +22,7 @@ A BotPlayer fights like a real player but the only thing is, its not a player. T
 
 ### **Zombie**
 
-A Zombie is similar to a BotPlayer. The only difference is Zombie's come in a difference form and makes noise. If no kits are selected, Zombies will use the bare hands to find. Zombie's will also have the ability to the following things.
+A Zombie is similar to a BotPlayer. The only difference is Zombie's come in a difference form and makes noise. If no kits are selected, Zombies will use the bare hands to fight. Zombie's will also have the ability to the following things.
 
 - Wear the Strongest armor in inventory
 - Use the strongest weapon in inventory
