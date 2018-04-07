@@ -30,6 +30,15 @@ A Zombie is similar to a BotPlayer. The only difference is Zombie's come in a di
 - AutoEquip Armor
 - Use GoldenApples, Strength Potions, Speed Potions, Splash Healing Potions and Soup
 
+### **PigMan**
+
+A Zombie Pigman uses a Gold Sword to kill players. Zombie Pigman's . The only difference is Zombie's come in a difference form and makes noise. If no kits are selected, Zombies will use the bare hands to fight. Zombie's will also have the ability to the following things.
+
+- Wear the Strongest armor in inventory
+- Use the strongest weapon in inventory
+- Switch weapon when hand is empty
+- AutoEquip Armor
+- Use GoldenApples, Strength Potions, Speed Potions, Splash Healing Potions and Soup
 
 ### **Skeleton**
 
