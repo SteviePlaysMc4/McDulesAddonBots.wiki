@@ -32,8 +32,9 @@ A Zombie is similar to a BotPlayer. The only difference is Zombie's come in a di
 
 ### **PigMan**
 
-A Zombie Pigman uses a Gold Sword to kill players. Zombie Pigman's has quick reflexes. It moves faster than a NormalBot. It is resistance to fire. The only difference is Zombie's come in a difference form and makes noise. If no kits are selected, Zombies will use the bare hands to fight.
+A Zombie Pigman uses a Gold Sword to kill players. Zombie Pigman's has quick reflexes. It moves faster than a NormalBot. It is resistance to fire. A Zombie PigMan can do the following thing.
 
+- Strafe - Very Slow.
 
 ### **Skeleton**
 
